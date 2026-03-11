@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="h-[var(--visual-viewport-height)]">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,12 +8,12 @@
     </head>
     <body>
         <main>
-            <header class="sticky top-0 h-16 bg-white shadow-md flex items-center gap-4 px-4">
+            <header class="sticky top-0 h-16 bg-white shadow-md flex items-center gap-4 px-4 overflow-x-scroll whitespace-nowrap">
                 <a href="/">/</a>
                 <a href="/flex">/flex</a>
                 <a href="/grid">/grid</a>
                 <a href="/sticky">/sticky</a>
-                <a href="/sticky-visual-viewport">/sticky-visual-viewport</a>
+                <a href="/sticky-visual-viewport" class="font-bold">/sticky-visual-viewport</a>
             </header>
             <section class="bg-slate-100 flex flex-col gap-6 p-4">
                 <div class="text-sm uppercase font-medium">scrolling page content</div>
@@ -59,7 +59,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       function onResize() {
-        document.documentElement.style.setProperty('--visual-viewport-height', `${visualViewport.height}px`);
+        document.documentElement.style.height = `${visualViewport.height}px`;
       }
 
       onResize();
