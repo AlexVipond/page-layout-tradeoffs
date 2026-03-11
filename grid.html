@@ -4,22 +4,22 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Grid Layout</title>
-        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     </head>
     <body>
         <main class="w-screen h-screen grid grid-rows-[auto_1fr_auto] overflow-hidden">
-            <header class="h-16 bg-blue-200 flex items-center gap-4 px-4">
+            <header class="z-10 h-16 bg-white shadow-md flex items-center gap-4 px-4">
                 <a href="/">/</a>
                 <a href="/grid">/grid</a>
                 <a href="/sticky">/sticky</a>
                 <a href="/flex">/flex</a>
             </header>
-            <section class="bg-blue-100 overflow-y-scroll flex flex-col gap-6 p-4">
+            <section class="bg-slate-100 overflow-y-scroll flex flex-col gap-6 p-4">
                 <div class="text-sm uppercase font-medium">scrolling page content</div>
-                <div class="flex flex-col gap-4">
-                    <input placeholder="test virtual keyboard" class="bg-white outline outline-blue-800" type="text" />
+                <div class="flex flex-col gap-4 items-center">
+                    <input placeholder="test virtual keyboard" class="w-full bg-white outline-1 outline-black" type="text" />
                     <button
-                        class="outline outline-blue-800 rounded"
+                        class="outline-1 outline-black rounded bg-blue-100 p-1"
                         onclick="scrollTargetIntoView()"
                     >
                         Scroll target into view
@@ -34,10 +34,10 @@
                 <p>Aenean molestie, arcu ac finibus tempus, elit diam porta velit, eu auctor enim tortor id mi. Mauris sit amet laoreet velit. Nunc non magna viverra, hendrerit enim vitae, consectetur purus. Curabitur mi nisi, pretium sit amet dictum suscipit, elementum ut dolor. Pellentesque sit amet fringilla magna. Curabitur pellentesque vestibulum aliquam. Phasellus aliquam consectetur magna quis auctor. Donec rutrum aliquam justo, sit amet fermentum tellus tempus eget. Proin mattis aliquam mi et egestas. Suspendisse vitae nunc at arcu feugiat vehicula. Fusce quis augue eget est dapibus auctor eu non lorem. Donec lobortis tincidunt enim, vitae elementum libero vestibulum efficitur. Ut quam libero, commodo at mauris id, iaculis egestas lacus.</p>
                 <p>Quisque felis orci, consectetur ac facilisis nec, mollis id nulla. Nullam pulvinar magna a facilisis sollicitudin. Maecenas in aliquam enim, quis dignissim augue. Vestibulum odio nisl, euismod sed velit eu, tempor congue sem. Ut ac arcu eleifend, tempus lectus non, viverra ante. Quisque quis interdum purus. Praesent elit purus, viverra id malesuada non, semper a neque. Aenean nec sapien a nisl finibus laoreet ut sed orci. Praesent interdum, diam id lobortis hendrerit, lectus risus ornare turpis, vitae tristique augue nulla nec lacus. Mauris quis tempus quam. Sed blandit congue tellus sit amet egestas. In id dolor eget mauris viverra consequat. Integer at gravida ipsum. Aliquam neque eros, egestas suscipit posuere quis, dignissim ullamcorper sem. Phasellus lobortis vitae nisl eget tempus. Nam mollis non dolor sit amet laoreet.</p>
                 <p>Morbi mollis nec neque sed aliquet. Nullam molestie tortor quis orci lobortis tincidunt. Etiam condimentum ac turpis at molestie. Nam volutpat tincidunt sem, ac laoreet ipsum auctor efficitur. Vivamus malesuada metus nisl, imperdiet viverra justo faucibus pretium. Integer vehicula sapien non scelerisque mollis. Proin ornare ante justo, sed elementum ex tempor a. Nunc vitae lobortis eros, ac vehicula orci. Sed mollis elit ac metus feugiat, a consequat dolor convallis.</p>
-                <div id="scroll-target" class="bg-blue-600 text-blue-50">scroll target</div>
+                <div id="scroll-target" class="bg-slate-500 text-slate-50 flex justify-center">scroll target</div>
                 <p>Duis fringilla, magna hendrerit porta efficitur, nibh elit imperdiet dui, non dapibus mi risus a leo. Interdum et malesuada fames ac ante ipsum primis in faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque commodo convallis lorem in faucibus. Nunc eget risus vitae nunc sodales feugiat at non lacus. Aliquam tortor massa, aliquam ut ligula a, posuere aliquam lacus. Integer tincidunt, purus eget tincidunt ultricies, dolor urna ornare neque, vel placerat orci mauris non libero. Suspendisse potenti. Mauris vitae ante nisl. Donec imperdiet arcu in elit scelerisque ullamcorper. Nulla rutrum, dolor at varius mattis, lectus augue laoreet ligula, id viverra libero augue et orci. Curabitur congue felis enim, a lacinia massa hendrerit a. In vulputate urna velit, eget pharetra enim sodales eu.</p>
             </section>
-            <footer class="h-16 bg-blue-200 flex items-center gap-4 px-4">footer nav</footer>
+            <footer class="relative h-16 bg-slate-700 text-slate-50 flex items-center gap-4 px-4">footer nav</footer>
         </main>
     </body>
     <script>
