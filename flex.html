@@ -7,7 +7,7 @@
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     </head>
     <body>
-        <main class="w-screen h-screen flex flex-col overflow-hidden">
+        <main class="w-screen h-[var(--visual-viewport-height)] flex flex-col overflow-hidden">
             <header class="flex-shrink-0 z-10 h-16 bg-white shadow-md flex items-center gap-4 px-4">
                 <a href="/">/</a>
                 <a href="/grid">/grid</a>
@@ -44,5 +44,15 @@
     function scrollTargetIntoView() {
         document.getElementById('scroll-target').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      function onResize() {
+        document.documentElement.style.setProperty('--visual-viewport-height', `${visualViewport.height}px`);
+      }
+
+      onResize();
+
+      visualViewport.addEventListener('resize', onResize);
+    });
     </script>
 </html>
